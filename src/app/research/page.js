@@ -60,7 +60,7 @@ export default function Research() {
                 Research Paper
               </Link>
               <Link
-                href="https://github.com/tarmacjupiter/latino-project"
+                href="https://github.com/brandgr1m/latino-project"
                 className="text-sm text-[#5c4f3d] hover:text-[#2c2416] transition-colors"
                 style={{ fontFamily: "'Source Serif Pro', serif" }}
               >
